@@ -2,7 +2,7 @@
 
 > Automated experiment record. Scores measure synthetic task queues, not real-world value or general intelligence.
 
-Status: **healthy_without_llm** · Completed **117** cycles · Accepted **8** improvements
+Status: **healthy_without_llm** · Completed **118** cycles · Accepted **8** improvements
 
 | Metric | Current result |
 |---|---|
@@ -15,15 +15,15 @@ Status: **healthy_without_llm** · Completed **117** cycles · Accepted **8** im
 
 At most 3 candidates per cycle. Candidates are parameter data, not new servers, accounts or schedulers.
 
-Latest experiment: 2026-12-11T09:11:43.276827+00:00 · github-actions
+Latest experiment: 2026-12-12T05:49:52.599260+00:00 · github-actions
 
 Model status: `unavailable`
 
 | Candidate | Origin | Training score | Evaluation score | Accepted |
 |---|---|---:|---:|---|
-| 69697325ecbd | bounded-mutation | 695.90 | 698.75 | no |
-| b83e87b02eef | bounded-mutation | 700.05 | 706.35 | no |
-| ea79a6d4d975 | bounded-mutation | 702.50 | 710.80 | no |
+| 35227339d253 | bounded-mutation | 711.80 | 696.00 | no |
+| b3aa28a9ee1b | bounded-mutation | 616.45 | 609.05 | no |
+| ba86a5a64eba | bounded-mutation | 715.70 | 693.45 | no |
 
 The evaluation set rotates each generation and participates in selection. It is not an untouched final test set; do not compare its scores across generations. The training set is fixed.
 
