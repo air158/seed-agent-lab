@@ -1,127 +1,18 @@
 {
   "version": 1,
-  "generation": 133,
+  "generation": 134,
   "policy": {
     "value_weight": 0.4246,
     "urgency_weight": 0.4,
     "age_weight": 1.7926,
     "effort_power": 0.0
   },
-  "status": "healthy",
+  "status": "healthy_without_llm",
   "day": "2026-12-19",
-  "cycles_today": 2,
+  "cycles_today": 3,
   "model_calls_today": 2,
-  "last_cycle_epoch": 1797681428.6237233,
+  "last_cycle_epoch": 1797699488.6880865,
   "history": [
-    {
-      "generation": 14,
-      "time": "2026-10-25T11:20:48.629515+00:00",
-      "model": {
-        "status": "unavailable",
-        "detail": "ValueError: model_quality: unchanged_policy"
-      },
-      "environment": "github-actions",
-      "evaluation": {
-        "parent_train": {
-          "value": 712.25,
-          "completed": 56.1,
-          "budget_used": 173.2
-        },
-        "parent_holdout": {
-          "value": 701.2,
-          "completed": 57.7,
-          "budget_used": 174.6
-        },
-        "candidates": [
-          {
-            "id": "c2628e896272",
-            "policy": {
-              "value_weight": 0.3682,
-              "urgency_weight": 0.3,
-              "age_weight": 1.1696,
-              "effort_power": 0.5559
-            },
-            "origin": "bounded-mutation",
-            "train": {
-              "value": 696.1,
-              "completed": 56.55,
-              "budget_used": 167.15
-            },
-            "holdout": {
-              "value": 688.6,
-              "completed": 58.7,
-              "budget_used": 170.6
-            },
-            "accepted": false
-          },
-          {
-            "id": "26ff34e90986",
-            "policy": {
-              "value_weight": 0.3682,
-              "urgency_weight": 0.3,
-              "age_weight": 1.1696,
-              "effort_power": 0.0
-            },
-            "origin": "bounded-mutation",
-            "train": {
-              "value": 713.25,
-              "completed": 55.15,
-              "budget_used": 175.0
-            },
-            "holdout": {
-              "value": 703.75,
-              "completed": 57.3,
-              "budget_used": 177.1
-            },
-            "accepted": true
-          },
-          {
-            "id": "86e4f447c11e",
-            "policy": {
-              "value_weight": 0.3682,
-              "urgency_weight": 0.0,
-              "age_weight": 1.1696,
-              "effort_power": 0.218
-            },
-            "origin": "bounded-mutation",
-            "train": {
-              "value": 684.0,
-              "completed": 53.85,
-              "budget_used": 164.65
-            },
-            "holdout": {
-              "value": 677.5,
-              "completed": 55.75,
-              "budget_used": 167.35
-            },
-            "accepted": false
-          }
-        ],
-        "winner": {
-          "id": "26ff34e90986",
-          "policy": {
-            "value_weight": 0.3682,
-            "urgency_weight": 0.3,
-            "age_weight": 1.1696,
-            "effort_power": 0.0
-          },
-          "origin": "bounded-mutation",
-          "train": {
-            "value": 713.25,
-            "completed": 55.15,
-            "budget_used": 175.0
-          },
-          "holdout": {
-            "value": 703.75,
-            "completed": 57.3,
-            "budget_used": 177.1
-          },
-          "accepted": true
-        },
-        "benchmark": "synthetic-task-scheduling-v1"
-      },
-      "winner_id": "26ff34e90986"
-    },
     {
       "generation": 15,
       "time": "2026-10-25T16:11:21.366592+00:00",
@@ -10781,6 +10672,94 @@
         "benchmark": "synthetic-task-scheduling-v1"
       },
       "winner_id": "b4441400b2f9"
+    },
+    {
+      "generation": 134,
+      "time": "2026-12-19T16:58:08.688087+00:00",
+      "model": {
+        "status": "not_requested"
+      },
+      "environment": "github-actions",
+      "evaluation": {
+        "parent_train": {
+          "value": 716.45,
+          "completed": 55.75,
+          "budget_used": 177.4
+        },
+        "parent_holdout": {
+          "value": 733.35,
+          "completed": 58.35,
+          "budget_used": 177.35
+        },
+        "candidates": [
+          {
+            "id": "28bbb6fbb6fc",
+            "policy": {
+              "value_weight": 1.476,
+              "urgency_weight": 0.4,
+              "age_weight": 1.7926,
+              "effort_power": 0.0
+            },
+            "origin": "bounded-mutation",
+            "train": {
+              "value": 697.6,
+              "completed": 54.15,
+              "budget_used": 169.45
+            },
+            "holdout": {
+              "value": 717.45,
+              "completed": 57.3,
+              "budget_used": 170.25
+            },
+            "accepted": false
+          },
+          {
+            "id": "b4441400b2f9",
+            "policy": {
+              "value_weight": 0.4246,
+              "urgency_weight": 0.4,
+              "age_weight": 1.7926,
+              "effort_power": 0.0
+            },
+            "origin": "bounded-mutation",
+            "train": {
+              "value": 716.45,
+              "completed": 55.75,
+              "budget_used": 177.4
+            },
+            "holdout": {
+              "value": 733.35,
+              "completed": 58.35,
+              "budget_used": 177.35
+            },
+            "accepted": false
+          },
+          {
+            "id": "8053211f5ce9",
+            "policy": {
+              "value_weight": 0.0,
+              "urgency_weight": 0.4,
+              "age_weight": 1.7926,
+              "effort_power": 0.0
+            },
+            "origin": "bounded-mutation",
+            "train": {
+              "value": 615.25,
+              "completed": 58.3,
+              "budget_used": 182.15
+            },
+            "holdout": {
+              "value": 627.35,
+              "completed": 59.8,
+              "budget_used": 182.95
+            },
+            "accepted": false
+          }
+        ],
+        "winner": null,
+        "benchmark": "synthetic-task-scheduling-v1"
+      },
+      "winner_id": null
     }
   ],
   "lineage": [
