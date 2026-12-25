@@ -2,7 +2,7 @@
 
 > Automated experiment record. Scores measure synthetic task queues, not real-world value or general intelligence.
 
-Status: **healthy_without_llm** · Completed **152** cycles · Accepted **10** improvements
+Status: **healthy_without_llm** · Completed **153** cycles · Accepted **10** improvements
 
 | Metric | Current result |
 |---|---|
@@ -10,20 +10,20 @@ Status: **healthy_without_llm** · Completed **152** cycles · Accepted **10** i
 | Initial policy baseline | 686.10 |
 | Change from baseline | +4.48% |
 | Successful open-model proposals | 35 |
-| Cycles today | 2 / 4 |
+| Cycles today | 3 / 4 |
 | Model attempts today | 2 / 2 |
 
 At most 3 candidates per cycle. Candidates are parameter data, not new servers, accounts or schedulers.
 
-Latest experiment: 2026-12-25T13:38:52.614341+00:00 · github-actions
+Latest experiment: 2026-12-25T22:48:41.419972+00:00 · github-actions
 
-Model status: `unavailable`
+Model status: `not_requested`
 
 | Candidate | Origin | Training score | Evaluation score | Accepted |
 |---|---|---:|---:|---|
-| bd6c6c68a96a | bounded-mutation | 705.95 | 706.40 | no |
-| 42f634730cbe | bounded-mutation | 715.90 | 711.05 | no |
-| c041a8e801fa | bounded-mutation | 691.20 | 694.75 | no |
+| 344d25ac0e95 | bounded-mutation | 682.60 | 673.40 | no |
+| fbbca587b9cc | bounded-mutation | 616.45 | 609.05 | no |
+| 37dce2634f28 | bounded-mutation | 715.90 | 703.55 | no |
 
 The evaluation set rotates each generation and participates in selection. It is not an untouched final test set; do not compare its scores across generations. The training set is fixed.
 
