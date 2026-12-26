@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generation": 153,
+  "generation": 154,
   "policy": {
     "value_weight": 0.4246,
     "urgency_weight": 0.4,
@@ -8,100 +8,11 @@
     "effort_power": 0.0
   },
   "status": "healthy_without_llm",
-  "day": "2026-12-25",
-  "cycles_today": 3,
-  "model_calls_today": 2,
-  "last_cycle_epoch": 1798238921.419972,
+  "day": "2026-12-26",
+  "cycles_today": 1,
+  "model_calls_today": 1,
+  "last_cycle_epoch": 1798263984.1678293,
   "history": [
-    {
-      "generation": 34,
-      "time": "2026-10-31T12:20:49.627883+00:00",
-      "model": {
-        "status": "unavailable",
-        "detail": "ValueError: model_quality: unchanged_policy"
-      },
-      "environment": "github-actions",
-      "evaluation": {
-        "parent_train": {
-          "value": 715.7,
-          "completed": 55.5,
-          "budget_used": 176.55
-        },
-        "parent_holdout": {
-          "value": 705.65,
-          "completed": 55.6,
-          "budget_used": 177.2
-        },
-        "candidates": [
-          {
-            "id": "7c0b593e4f7a",
-            "policy": {
-              "value_weight": 0.2209,
-              "urgency_weight": 0.3,
-              "age_weight": 1.8509,
-              "effort_power": 0.0
-            },
-            "origin": "bounded-mutation",
-            "train": {
-              "value": 707.85,
-              "completed": 56.7,
-              "budget_used": 180.6
-            },
-            "holdout": {
-              "value": 697.05,
-              "completed": 56.45,
-              "budget_used": 179.7
-            },
-            "accepted": false
-          },
-          {
-            "id": "1b1ec1915bb4",
-            "policy": {
-              "value_weight": 0.3682,
-              "urgency_weight": 0.3,
-              "age_weight": 1.8509,
-              "effort_power": 0.2151
-            },
-            "origin": "bounded-mutation",
-            "train": {
-              "value": 713.1,
-              "completed": 56.5,
-              "budget_used": 173.25
-            },
-            "holdout": {
-              "value": 703.2,
-              "completed": 56.3,
-              "budget_used": 173.15
-            },
-            "accepted": false
-          },
-          {
-            "id": "ba86a5a64eba",
-            "policy": {
-              "value_weight": 0.3682,
-              "urgency_weight": 0.3,
-              "age_weight": 1.8509,
-              "effort_power": 0.0
-            },
-            "origin": "bounded-mutation",
-            "train": {
-              "value": 715.7,
-              "completed": 55.5,
-              "budget_used": 176.55
-            },
-            "holdout": {
-              "value": 705.65,
-              "completed": 55.6,
-              "budget_used": 177.2
-            },
-            "accepted": false
-          }
-        ],
-        "winner": null,
-        "benchmark": "synthetic-task-scheduling-v1"
-      },
-      "winner_id": null
-    },
     {
       "generation": 35,
       "time": "2026-10-31T21:29:49.729653+00:00",
@@ -10735,6 +10646,95 @@
               "value": 703.55,
               "completed": 56.5,
               "budget_used": 177.0
+            },
+            "accepted": false
+          }
+        ],
+        "winner": null,
+        "benchmark": "synthetic-task-scheduling-v1"
+      },
+      "winner_id": null
+    },
+    {
+      "generation": 154,
+      "time": "2026-12-26T05:46:24.167829+00:00",
+      "model": {
+        "status": "unavailable",
+        "detail": "ValueError: model_quality: unchanged_policy"
+      },
+      "environment": "github-actions",
+      "evaluation": {
+        "parent_train": {
+          "value": 716.85,
+          "completed": 56.0,
+          "budget_used": 177.75
+        },
+        "parent_holdout": {
+          "value": 720.7,
+          "completed": 56.7,
+          "budget_used": 176.35
+        },
+        "candidates": [
+          {
+            "id": "1ac7b47ee24c",
+            "policy": {
+              "value_weight": 0.4246,
+              "urgency_weight": 0.4,
+              "age_weight": 2.3415,
+              "effort_power": 0.0
+            },
+            "origin": "bounded-mutation",
+            "train": {
+              "value": 715.9,
+              "completed": 55.9,
+              "budget_used": 177.6
+            },
+            "holdout": {
+              "value": 721.1,
+              "completed": 56.65,
+              "budget_used": 176.25
+            },
+            "accepted": false
+          },
+          {
+            "id": "5ac2962b7f04",
+            "policy": {
+              "value_weight": 0.4246,
+              "urgency_weight": 0.4,
+              "age_weight": 3.6136,
+              "effort_power": 0.0
+            },
+            "origin": "bounded-mutation",
+            "train": {
+              "value": 712.5,
+              "completed": 55.85,
+              "budget_used": 178.35
+            },
+            "holdout": {
+              "value": 720.7,
+              "completed": 57.2,
+              "budget_used": 177.35
+            },
+            "accepted": false
+          },
+          {
+            "id": "6452ad81f050",
+            "policy": {
+              "value_weight": 0.4246,
+              "urgency_weight": 0.4,
+              "age_weight": 2.5377,
+              "effort_power": 0.0
+            },
+            "origin": "bounded-mutation",
+            "train": {
+              "value": 716.85,
+              "completed": 56.0,
+              "budget_used": 177.75
+            },
+            "holdout": {
+              "value": 720.7,
+              "completed": 56.7,
+              "budget_used": 176.35
             },
             "accepted": false
           }
